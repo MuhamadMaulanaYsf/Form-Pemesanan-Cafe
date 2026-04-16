@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <table>
+    <form><title>Form Pemesanan Cafe</title></form>
+    <style>
+        body {
+            font-family: Arial;
+            padding: 20px;
+        }
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+        .hasil {
+            margin-top: 20px;
+            border: 1px solid #000;
+            padding: 10px;
+            width: 300px;
+        }
+    </style>
+    </table>
+</head>
+<body>
+
+    <h2>Form Pemesanan Cafe</h2>
+
+    <label>Nama Pelanggan:</label>
+    <input type="text" id="nama">
+
+    <label>Pilihan Menu:</label>
+    <select id="menu">
+        <option value="">-- Pilih --</option>
+        <option value="10000">Kopi</option>
+        <option value="8000">Teh</option>
+        <option value="12000">Jus</option>
+    </select>
+
+    <label>Jumlah:</label>
+    <input type="number" id="jumlah">
+
+    <br><br>
+    <button onclick="hitung()">Pesan</button>
+
+    <div class="hasil" id="output">
+        <p>Nama Pelanggan: -</p>
+        <p>Pilihan Menu: -</p>
+        <p>Harga: -</p>
+        <p>Jumlah: -</p>
+        <p>Total Harga: -</p>
+    </div>
+
+     <script src="hitung.js"></script>
+
+</body>
+</html>
+
